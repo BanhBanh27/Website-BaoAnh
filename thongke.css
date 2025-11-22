@@ -1,0 +1,50 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.thongke {
+  display: flex;
+}
+
+.sidebar {
+  text-align: center;
+}
+
+.logo {
+  color: white;
+  font-family: "Inter", sans-serif;
+  margin-top: 35px;
+  margin-bottom: 10px;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-bottom: 5px;
+}
+
+.sidebar {
+  background-color: #2b801a;
+  width: 80px;
+  height: 729px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bieudo img {
+  width: 1440px;
+  height: 725px;
+}
+
+i {
+  font-size: 32px;
+  color: white;
+  margin: 25px auto;
+}
+
+i:hover {
+  transform: scale(1.05);
+}

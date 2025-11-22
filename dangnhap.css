@@ -1,0 +1,57 @@
+* {
+  background-color: #e6ffe8;
+}
+
+.dangnhap {
+  text-align: center;
+  padding-top: 28px;
+}
+
+.title {
+  margin-top: 20px;
+  font-size: 40px;
+  color: #8f4a0f;
+  font-family: "Inter", sans-serif;
+  font-weight: 750;
+}
+
+img {
+  border-radius: 50%;
+  border: 11.5px solid #8f4a0f;
+  width: 200px;
+  height: 200px;
+}
+
+.in {
+  display: flex;
+  flex-direction: column;
+}
+
+.in input {
+  border: 1.5px solid #8f4a0f;
+  width: 580px;
+  height: 32px;
+  margin: auto;
+  margin-top: 28px;
+  padding-left: 12.5px;
+  background-color: white;
+}
+
+.in .input::placeholder {
+  color: #8f4a0f;
+}
+
+.in a {
+  color: white;
+  background-color: #ba8041;
+  width: 250px;
+  height: 30px;
+  margin: 60px auto;
+  font-size: 20px;
+  text-decoration: none;
+  padding-top: 8px;
+}
+
+a:hover {
+  transform: scale(1.05);
+}

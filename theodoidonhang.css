@@ -1,0 +1,173 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Inter",sans-serif;
+}
+
+.top-bar {
+  color: white;
+  background-color: rgba(43, 128, 26, 1);
+  padding: 15px 35px;
+  font-size: 18px;
+  justify-content: space-between;
+  align-items: center;
+  display: flex;
+}
+
+.top-bar .right {
+  display: flex;
+  gap: 70px;
+}
+
+.auth {
+  display: flex;
+  gap: 10px;
+}
+
+.top-bar a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-bar {
+  background-color: white;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+  padding: 15px 35px;
+  font-size: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-bar .logo {
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid white;
+  cursor: pointer;
+  width: 75px;
+  height: 75px;
+}
+
+.nav-bar .search-box input {
+  display: flex;
+  margin: auto;
+  width: 700px;
+  height: 35px;
+  background-color: rgba(239, 239, 239, 1);
+  color: rgba(101, 101, 101, 1);
+  padding: 0px 12px;
+}
+
+.nav-bar {
+  display: flex;
+  font-size: 18px;
+}
+
+.cart {
+  text-decoration: none;
+  color: black;
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+    gap:50px;
+    padding-top: 50px;
+}
+
+.taikhoan {
+    width: 450px;
+    height: 380px; 
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+
+.trangthai {
+    width: 920px;
+    height: 380px;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+
+.taikhoan .cus {
+    color: #458E36;
+}
+
+.customer {
+    display: flex;
+    
+}
+
+.i-c {
+    background-color: #DBFFD4;
+    color: #458E36;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    align-items: center;
+}
+
+.i-c i {
+    font-size: 24px;
+}
+
+.log {
+    height: 312px;
+    border-top: 3px solid #DEDEDE;
+}
+
+.button a {
+    text-decoration: none;
+}
+
+.button {
+    display: flex;
+    margin-top: 20px;
+}
+
+.dangnhap {
+    background-color: #458E36;
+    width: 96px;
+    height: 32px;
+    border-radius: 10%;
+    margin-left: 40px;
+}
+
+.dangky {
+    padding-left: 20px;
+}
+
+.dangnhap a{ color: white; font-weight: 550;}
+
+.dangky a {color: black; font-weight: 550;}
+
+.text {
+    color:#8B8B8B;
+    font-weight: 300;
+    font-size: 15px;
+    padding: 10px 15px;
+}
+
+.trangthai1 {
+    margin-left: 50px;
+    margin-top: 40px;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.lichsu {
+    margin-left: 30px;
+}
+
+.hehe {
+    border-top: 1.5px solid #DEDEDE;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 8%;
+    color: #8B8B8B;
+    font-size: 14px;
+    flex-direction: column;
+}
+
+.hehe i {
+    font-size: 50px;
+}

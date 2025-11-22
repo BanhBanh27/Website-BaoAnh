@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+.top-bar {
+  color: white;
+  background-color: rgba(43, 128, 26, 1);
+  padding: 15px 35px;
+  font-size: 18px;
+  justify-content: space-between;
+  align-items: center;
+  display: flex;
+}
+
+.top-bar .right {
+  display: flex;
+  gap: 70px;
+}
+
+.auth {
+  display: flex;
+  gap: 10px;
+}
+
+.top-bar a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-bar {
+  background-color: white;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+  padding: 15px 35px;
+  font-size: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-bar .logo {
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid white;
+  cursor: pointer;
+  width: 75px;
+  height: 75px;
+}
+
+.nav-bar .search-box input {
+  display: flex;
+  margin: auto;
+  width: 700px;
+  height: 35px;
+  background-color: rgba(239, 239, 239, 1);
+  color: rgba(101, 101, 101, 1);
+  padding: 0px 12px;
+}
+
+.nav-bar {
+  display: flex;
+  font-size: 18px;
+}
+
+.cart {
+  text-decoration: none;
+  color: black;
+}
+
+.img img {
+    width: 294px;
+    height: 348px;
+    border-radius: 8%;
+}
+
+.content {
+    padding-top: 5px;
+    display: flex;
+    margin-left: 80px;
+}
+
+.mota1 {
+    margin-left: 20px;
+}
+
+.text {
+    font-weight: 600;
+}
+
+.button {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.price {
+    border: 1px solid #E6E6E6;
+    background-color: #FAFAFA;
+    border-radius: 10%;
+    width: 400px;
+    height: 30px;
+    padding-top:7px ;
+}
+
+.gia {
+    color:red;
+}
+
+.add {
+    border: 1px solid #2C9920;
+    color: #2C9920;
+    border-radius:10% ;
+    width: 192px;
+    height:32px;
+     padding: 7px 45px;
+}
+
+.buy {
+    background-color: #2C9920;
+    color: white;
+    border-radius:10% ;
+    width: 192px;
+    height:32px;
+    padding: 7px 60px;
+}
+
+.haha {
+    padding-top: 20px;
+}
+
+.footer {
+    padding-left: 80px;
+    padding-top: 50px;
+}
+
+.hinhmh{
+    justify-content: space-between;
+    display: flex;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25); ;
+    width: 1300px;
+}
+
+.hinhmh img {
+    width: 140px;
+    height: 140px;
+    border-radius: 10%;
+}
